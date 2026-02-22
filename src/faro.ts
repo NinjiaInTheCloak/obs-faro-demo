@@ -4,11 +4,12 @@ import { TracingInstrumentation } from '@grafana/faro-web-tracing'
 // ============================================================
 // FARO CONFIGURATION
 // Set VITE_FARO_URL in .env (local) or in your hosting provider's env vars.
-// Format: https://faro-collector-prod-<region>.grafana.net/collect/<app-key>
+// Step A (Grafana Cloud): https://faro-collector-prod-<region>.grafana.net/collect/<app-key>
+// Step B (Self-hosted Alloy): https://faro.obs.education.nsw.gov.au/collect
 // ============================================================
 const FARO_COLLECTOR_URL =
   import.meta.env.VITE_FARO_URL ||
-  'https://faro-collector-prod-au-southeast-0.grafana.net/collect/9ec919111f87536316636b0b4a8001e7'
+  'https://faro.obs.education.nsw.gov.au/collect'
 
 export const faro = initializeFaro({
   url: FARO_COLLECTOR_URL,
