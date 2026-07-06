@@ -13,6 +13,7 @@ const FARO_COLLECTOR_URL =
 
 export const faro = initializeFaro({
   url: FARO_COLLECTOR_URL,
+  dedupe: false,
 
   app: {
     name: 'Faro Edu App Demo',
