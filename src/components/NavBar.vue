@@ -13,6 +13,7 @@ import { RouterLink } from 'vue-router'
       <li><RouterLink to="/courses" active-class="active">Courses</RouterLink></li>
       <li><RouterLink to="/enroll" active-class="active">Enroll</RouterLink></li>
       <li><RouterLink to="/diagnostics" active-class="active">Diagnostics</RouterLink></li>
+      <li><RouterLink to="/crash" active-class="active">Crash Test</RouterLink></li>
     </ul>
   </nav>
 </template>

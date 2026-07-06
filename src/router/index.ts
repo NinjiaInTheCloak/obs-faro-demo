@@ -5,6 +5,7 @@ import DashboardPage from '../pages/DashboardPage.vue'
 import CourseCatalogPage from '../pages/CourseCatalogPage.vue'
 import EnrollmentPage from '../pages/EnrollmentPage.vue'
 import DiagnosticsPage from '../pages/DiagnosticsPage.vue'
+import CrashOnLoadPage from '../pages/CrashOnLoadPage.vue'
 
 const router = createRouter({
   history: createWebHistory(),
@@ -13,6 +14,7 @@ const router = createRouter({
     { path: '/courses', name: 'Courses', component: CourseCatalogPage },
     { path: '/enroll', name: 'Enroll', component: EnrollmentPage },
     { path: '/diagnostics', name: 'Diagnostics', component: DiagnosticsPage },
+    { path: '/crash', name: 'CrashOnLoad', component: CrashOnLoadPage },
   ],
 })
 

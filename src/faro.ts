@@ -18,6 +18,7 @@ export const faro = initializeFaro({
     name: 'Faro Edu App Demo',
     version: '1.0.0',
     environment: 'development',
+    namespace: 'faro-edu-app-demo.development',
   },
 
   instrumentations: [
